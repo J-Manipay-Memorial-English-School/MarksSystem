@@ -14,7 +14,7 @@ A web-based school marks management system developed by **Jegathayini Thiruchche
 
 🔗 **[Explore the Demo](YOUR_DEMO_LINK)**
 
-👩‍💻 **Developed by:** [Jegathayini Thiruchchelvam](YOUR_GITHUB_PROFILE_LINK)
+👩‍💻 **Developed by:** [Jegathayini Thiruchchelvam](https://github.com/Jegathayini)
 
 📂 **[Original Project Repository](https://github.com/Jegathayini/school_marks_system)**
 
