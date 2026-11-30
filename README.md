@@ -12,7 +12,7 @@ A web-based school marks management system developed by **Jegathayini Thiruchche
 - Student report generation and PDF exports
 - Grade-wise and all-grade report downloads
 
-🔗 **[Explore the Demo](YOUR_DEMO_LINK)**
+🔗 **[Explore the Demo](https://j-manipay-memorial-english-school.github.io/MarksSystem/)**
 
 👩‍💻 **Developed by:** [Jegathayini Thiruchchelvam](https://github.com/Jegathayini)
 
